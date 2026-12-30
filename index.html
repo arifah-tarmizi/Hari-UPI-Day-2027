@@ -1,0 +1,1054 @@
+<!DOCTYPE html>
+<html lang="ms" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Hari Terbuka UPI Day 2027 | Dewan Utama, KTD</title>
+
+  <!-- Tailwind CSS CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <!-- Fon Google: Playfair Display (Tajuk Editorial) & Inter (Teks Mudah Dibaca) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,600;0,700;1,600&display=swap" rel="stylesheet" />
+
+  <!-- Konfigurasi Tailwind untuk Palet Reka Bentuk A -->
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            perkamen: '#FAF5EB',
+            gading: '#FFFDF8',
+            garisan: '#D8C7B2',
+            terakota: '#B84A27',
+            terakotaGelap: '#963A1D',
+            emas: '#C98A1E',
+            dakwat: '#2A1E17',
+            dakwatLembut: '#5A4A3F'
+          },
+          fontFamily: {
+            editorial: ['"Playfair Display"', 'Georgia', 'serif'],
+            sans: ['Inter', 'system-ui', 'sans-serif']
+          }
+        }
+      }
+    };
+  </script>
+
+  <style>
+    /* Kemasan fokus mudah diakses & peralihan halus */
+    :focus-visible {
+      outline: 2px solid #B84A27;
+      outline-offset: 2px;
+    }
+
+    /* Animasi masuk halus untuk modal & pemberitahuan */
+    @keyframes fadeSlideUp {
+      from {
+        opacity: 0;
+        transform: translateY(10px);
+      }
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+    .animate-fade-up {
+      animation: fadeSlideUp 0.25s ease-out forwards;
+    }
+  </style>
+</head>
+<body class="bg-perkamen text-dakwat font-sans antialiased selection:bg-terakota/20 selection:text-dakwat overflow-x-hidden">
+
+  <!-- ========================================================= -->
+  <!-- BAR NAVIGASI ATAS (MELEKIT & MESRA TELEFON)               -->
+  <!-- ========================================================= -->
+  <nav class="sticky top-0 z-40 bg-perkamen/95 backdrop-blur-md border-b border-garisan">
+    <div class="max-w-5xl mx-auto px-4 sm:px-6">
+      <div class="flex items-center justify-between h-16">
+        <!-- Jenama / Tajuk Ringkas -->
+        <a href="#utama" class="flex items-center gap-2.5 group">
+          <span class="w-9 h-9 rounded-xl bg-terakota text-gading font-editorial font-bold text-base flex items-center justify-center shadow-sm group-hover:bg-terakotaGelap transition-colors">
+            U
+          </span>
+          <div class="leading-tight">
+            <span class="block font-editorial font-bold text-base sm:text-lg text-dakwat">UPI Day 2027</span>
+            <span class="block text-[11px] font-medium text-dakwatLembut">Dewan Utama, KTD</span>
+          </div>
+        </a>
+
+        <!-- Pautan Navigasi Desktop -->
+        <div class="hidden md:flex items-center gap-6 text-sm font-medium text-dakwatLembut">
+          <a href="#aturcara" class="hover:text-terakota transition-colors py-2">Atur Cara</a>
+          <a href="#penceramah" class="hover:text-terakota transition-colors py-2">Penceramah</a>
+          <a href="#checkpoint" class="hover:text-terakota transition-colors py-2">Tempat &amp; Check Point</a>
+          <button type="button" data-open-modal class="px-4 py-2.5 rounded-xl bg-terakota hover:bg-terakotaGelap text-gading text-xs font-semibold tracking-wide shadow-sm transition-colors">
+            Daftar hari terbuka kami
+          </button>
+        </div>
+
+        <!-- Butang Menu Mudah Alih -->
+        <button id="mobile-menu-btn" type="button" aria-expanded="false" aria-controls="mobile-menu" class="md:hidden p-2.5 rounded-xl border border-garisan bg-gading text-dakwat hover:border-terakota transition-colors" aria-label="Buka menu navigasi">
+          <svg id="icon-menu-open" class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round">
+            <path d="M4 7h16M4 12h16M4 17h16" />
+          </svg>
+          <svg id="icon-menu-close" class="w-5 h-5 hidden" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round">
+            <path d="M6 6l12 12M18 6L6 18" />
+          </svg>
+        </button>
+      </div>
+    </div>
+
+    <!-- Menu Dropdown Mudah Alih -->
+    <div id="mobile-menu" class="hidden md:hidden bg-gading border-t border-garisan px-4 pt-3 pb-5 space-y-2 shadow-lg">
+      <a href="#utama" class="mobile-nav-link block px-3 py-2.5 rounded-xl text-sm font-medium text-dakwat hover:bg-perkamen">Utama</a>
+      <a href="#aturcara" class="mobile-nav-link block px-3 py-2.5 rounded-xl text-sm font-medium text-dakwat hover:bg-perkamen">Atur Cara &amp; Aktiviti</a>
+      <a href="#penceramah" class="mobile-nav-link block px-3 py-2.5 rounded-xl text-sm font-medium text-dakwat hover:bg-perkamen">Penceramah</a>
+      <a href="#checkpoint" class="mobile-nav-link block px-3 py-2.5 rounded-xl text-sm font-medium text-dakwat hover:bg-perkamen">Tempat &amp; Check Point</a>
+      <div class="pt-2">
+        <button type="button" data-open-modal class="w-full py-3 px-4 rounded-xl bg-terakota hover:bg-terakotaGelap text-gading text-sm font-semibold shadow-sm transition-colors">
+          Daftar hari terbuka kami
+        </button>
+      </div>
+    </div>
+  </nav>
+
+  <!-- ========================================================= -->
+  <!-- KANDUNGAN UTAMA HALAMAN                                   -->
+  <!-- ========================================================= -->
+  <main class="max-w-5xl mx-auto px-4 sm:px-6 py-8 sm:py-12 space-y-8 sm:space-y-10">
+
+    <!-- 1. SEKSYEN HERO EDITORIAL BERBINGKAI -->
+    <section id="utama" class="relative bg-gading border border-garisan rounded-2xl p-6 sm:p-10 shadow-sm overflow-hidden">
+      <!-- Corak Geometri SVG Nipis di Sudut Atas -->
+      <svg class="absolute top-0 right-0 w-44 h-44 sm:w-64 sm:h-64 text-emas/15 pointer-events-none" viewBox="0 0 160 160" fill="none" aria-hidden="true">
+        <circle cx="130" cy="30" r="78" stroke="currentColor" stroke-width="1.2" />
+        <circle cx="130" cy="30" r="54" stroke="currentColor" stroke-width="1.2" stroke-dasharray="4 4" />
+        <circle cx="130" cy="30" r="30" stroke="currentColor" stroke-width="1" />
+        <path d="M50 0L160 110M85 0L160 75" stroke="currentColor" stroke-width="0.9" />
+      </svg>
+
+      <div class="relative z-10 max-w-3xl">
+        <!-- Lencana Rasmi -->
+        <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-perkamen border border-garisan text-xs font-semibold uppercase tracking-[0.14em] text-terakota mb-4">
+          <span>Buku Program Digital</span>
+          <span class="w-1 h-1 rounded-full bg-emas"></span>
+          <span>KTD</span>
+        </div>
+
+        <!-- Tajuk Utama -->
+        <h1 class="font-editorial text-3xl sm:text-5xl font-bold leading-tight text-dakwat">
+          Hari Terbuka UPI Day
+        </h1>
+
+        <p class="mt-3.5 text-base sm:text-lg leading-relaxed text-dakwatLembut">
+          Program akademik dan pameran khas untuk <strong class="text-dakwat font-semibold">Pelajar Diploma &amp; Pensyarah</strong>. Sertai sesi ceramah inspirasi, aktiviti pameran, serta jelajah check point di sekitar kampus.
+        </p>
+
+        <!-- Ringkasan Info Utama (Tarikh, Masa, Tempat) -->
+        <div class="mt-6 grid grid-cols-1 sm:grid-cols-3 gap-3">
+          <!-- Tarikh -->
+          <div class="bg-perkamen/80 border border-garisan rounded-xl p-3.5 flex items-start gap-3">
+            <div class="w-9 h-9 rounded-lg bg-gading border border-garisan flex items-center justify-center text-terakota shrink-0">
+              <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                <rect x="3" y="4" width="18" height="18" rx="2" />
+                <path d="M16 2v4M8 2v4M3 10h18" />
+              </svg>
+            </div>
+            <div>
+              <p class="text-[11px] font-semibold uppercase tracking-wider text-dakwatLembut">Tarikh</p>
+              <p class="text-sm font-bold text-dakwat mt-0.5">21–25 Mac 2027</p>
+            </div>
+          </div>
+
+          <!-- Masa -->
+          <div class="bg-perkamen/80 border border-garisan rounded-xl p-3.5 flex items-start gap-3">
+            <div class="w-9 h-9 rounded-lg bg-gading border border-garisan flex items-center justify-center text-emas shrink-0">
+              <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                <circle cx="12" cy="12" r="9" />
+                <path d="M12 7v5l3 2" stroke-linecap="round" />
+              </svg>
+            </div>
+            <div>
+              <p class="text-[11px] font-semibold uppercase tracking-wider text-dakwatLembut">Masa</p>
+              <p class="text-sm font-bold text-dakwat mt-0.5">8:00 PG – 4:00 PTG</p>
+            </div>
+          </div>
+
+          <!-- Tempat -->
+          <div class="bg-perkamen/80 border border-garisan rounded-xl p-3.5 flex items-start gap-3">
+            <div class="w-9 h-9 rounded-lg bg-gading border border-garisan flex items-center justify-center text-terakota shrink-0">
+              <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z" />
+                <circle cx="12" cy="10" r="3" />
+              </svg>
+            </div>
+            <div>
+              <p class="text-[11px] font-semibold uppercase tracking-wider text-dakwatLembut">Tempat</p>
+              <p class="text-sm font-bold text-dakwat mt-0.5">Dewan Utama, KTD</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Panduan Ringkas Cara Mendaftar -->
+        <div class="mt-5 bg-perkamen border border-garisan rounded-xl p-4 text-sm text-dakwatLembut leading-relaxed">
+          <strong class="text-terakota">Cara Mendaftar:</strong> Klik butang <em>"Daftar hari terbuka kami"</em> di bawah, lengkapkan maklumat pelajar diploma atau pensyarah, dan simpan pas digital anda untuk pengesahan di kaunter pendaftaran (8:00 PG – 9:00 PG) di Dewan Utama, KTD.
+        </div>
+
+        <!-- Barisan Butang Tindakan Utama -->
+        <div class="mt-6 flex flex-col sm:flex-row items-stretch sm:items-center gap-3">
+          <button type="button" data-open-modal class="py-3.5 px-6 rounded-xl bg-terakota hover:bg-terakotaGelap text-gading text-sm sm:text-base font-semibold tracking-wide shadow-sm transition-colors flex items-center justify-center gap-2">
+            <span>Daftar hari terbuka kami</span>
+            <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M5 12h14M12 5l7 7-7 7" />
+            </svg>
+          </button>
+
+          <button id="btn-download-ics" type="button" class="py-3.5 px-5 rounded-xl bg-gading hover:bg-perkamen border border-garisan text-dakwat text-sm font-semibold transition-colors flex items-center justify-center gap-2">
+            <svg class="w-4 h-4 text-emas" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+              <rect x="3" y="4" width="18" height="18" rx="2" />
+              <path d="M16 2v4M8 2v4M3 10h18M12 14v4M10 16h4" />
+            </svg>
+            <span>Simpan ke Kalendar</span>
+          </button>
+
+          <button id="btn-copy-info" type="button" class="py-3.5 px-5 rounded-xl bg-gading hover:bg-perkamen border border-garisan text-dakwat text-sm font-semibold transition-colors flex items-center justify-center gap-2">
+            <svg class="w-4 h-4 text-terakota" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+              <rect x="9" y="9" width="13" height="13" rx="2" />
+              <path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1" />
+            </svg>
+            <span>Salin Info</span>
+          </button>
+        </div>
+
+        <!-- Sepanduk Status Jika Pengguna Sudah Mendaftar -->
+        <div id="registered-banner" class="hidden mt-5 bg-gading border-2 border-emas/60 rounded-xl p-4 flex flex-col sm:flex-row sm:items-center justify-between gap-3">
+          <div class="flex items-center gap-3">
+            <span class="w-9 h-9 rounded-full bg-emas/15 text-emas flex items-center justify-center shrink-0">
+              <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M20 6L9 17l-5-5" />
+              </svg>
+            </span>
+            <div>
+              <p class="text-sm font-bold text-dakwat">Anda telah berdaftar untuk UPI Day 2027</p>
+              <p id="registered-banner-meta" class="text-xs text-dakwatLembut"></p>
+            </div>
+          </div>
+          <button type="button" id="btn-view-pass" class="px-4 py-2 rounded-lg bg-perkamen hover:bg-garisan/40 border border-garisan text-xs font-semibold text-dakwat transition-colors shrink-0">
+            Lihat Pas Digital
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- 2. SEKSYEN ATUR CARA & AKTIVITI (GARIS MASA MENEGAK + PENAPIS) -->
+    <section id="aturcara" class="bg-gading border border-garisan rounded-2xl p-6 sm:p-8 shadow-sm scroll-mt-24">
+      <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-4 border-b border-garisan pb-4 mb-6">
+        <div>
+          <p class="text-xs font-semibold uppercase tracking-[0.16em] text-terakota">Jadual Harian (21–25 Mac 2027)</p>
+          <h2 class="font-editorial text-2xl sm:text-3xl font-bold text-dakwat mt-1">Atur Cara &amp; Aktiviti</h2>
+        </div>
+
+        <!-- Butang Penapis Sesi -->
+        <div class="inline-flex rounded-xl bg-perkamen border border-garisan p-1 self-start sm:self-auto" role="tablist" aria-label="Tapis sesi atur cara">
+          <button type="button" data-filter="semua" class="filter-btn px-3.5 py-2 rounded-lg text-xs font-semibold bg-terakota text-gading transition-colors">
+            Semua (4)
+          </button>
+          <button type="button" data-filter="pagi" class="filter-btn px-3.5 py-2 rounded-lg text-xs font-semibold text-dakwatLembut hover:text-dakwat transition-colors">
+            Sesi Pagi
+          </button>
+          <button type="button" data-filter="petang" class="filter-btn px-3.5 py-2 rounded-lg text-xs font-semibold text-dakwatLembut hover:text-dakwat transition-colors">
+            Sesi Petang
+          </button>
+        </div>
+      </div>
+
+      <!-- Garis Masa Menegak Editorial -->
+      <div id="timeline-list" class="relative pl-6 sm:pl-8 space-y-6 before:content-[''] before:absolute before:left-[9px] sm:before:left-[11px] before:top-2 before:bottom-2 before:w-[2px] before:bg-garisan">
+
+        <!-- Sesi 1: 8:00 - 9:00 PG -->
+        <article class="timeline-item relative bg-perkamen/50 border border-garisan/80 rounded-xl p-4 sm:p-5 transition-all" data-period="pagi">
+          <span class="absolute -left-[22px] sm:-left-[28px] top-5 w-3.5 h-3.5 rounded-full bg-terakota ring-4 ring-gading"></span>
+          <div class="flex flex-wrap items-center justify-between gap-2">
+            <span class="inline-flex items-center gap-1.5 text-xs font-bold tracking-wider uppercase text-terakota">
+              8:00 PG – 9:00 PG
+            </span>
+            <span class="text-[11px] font-medium px-2.5 py-0.5 rounded-full bg-gading border border-garisan text-dakwatLembut">
+              Dewan Utama, KTD
+            </span>
+          </div>
+          <h3 class="font-editorial text-lg sm:text-xl font-bold text-dakwat mt-1.5">Pendaftaran</h3>
+          <p class="text-sm text-dakwatLembut mt-1 leading-relaxed">
+            Pengesahan kehadiran pelajar diploma dan pensyarah di kaunter pendaftaran serta pengambilan kit program Hari Terbuka UPI Day.
+          </p>
+        </article>
+
+        <!-- Sesi 2: 10:00 PG - 12:00 TGH -->
+        <article class="timeline-item relative bg-perkamen/50 border border-garisan/80 rounded-xl p-4 sm:p-5 transition-all" data-period="pagi">
+          <span class="absolute -left-[22px] sm:-left-[28px] top-5 w-3.5 h-3.5 rounded-full bg-emas ring-4 ring-gading"></span>
+          <div class="flex flex-wrap items-center justify-between gap-2">
+            <span class="inline-flex items-center gap-1.5 text-xs font-bold tracking-wider uppercase text-emas">
+              10:00 PG – 12:00 TGH
+            </span>
+            <span class="text-[11px] font-medium px-2.5 py-0.5 rounded-full bg-gading border border-garisan text-dakwatLembut">
+              Dewan Utama, KTD
+            </span>
+          </div>
+          <h3 class="font-editorial text-lg sm:text-xl font-bold text-dakwat mt-1.5">Talk / Ceramah Utama</h3>
+          <p class="text-sm text-dakwatLembut mt-1 leading-relaxed">
+            Sesi ceramah dan perkongsian ilmu bersama penceramah jemputan, <strong class="text-dakwat">Dr Abdullah Sudin</strong>, diikuti sesi soal jawab interaktif bersama pelajar diploma dan pensyarah.
+          </p>
+        </article>
+
+        <!-- Sesi 3: 12:00 TGH - 2:00 PTG -->
+        <article class="timeline-item relative bg-perkamen/50 border border-garisan/80 rounded-xl p-4 sm:p-5 transition-all" data-period="petang">
+          <span class="absolute -left-[22px] sm:-left-[28px] top-5 w-3.5 h-3.5 rounded-full bg-dakwatLembut ring-4 ring-gading"></span>
+          <div class="flex flex-wrap items-center justify-between gap-2">
+            <span class="inline-flex items-center gap-1.5 text-xs font-bold tracking-wider uppercase text-dakwatLembut">
+              12:00 TGH – 2:00 PTG
+            </span>
+            <span class="text-[11px] font-medium px-2.5 py-0.5 rounded-full bg-gading border border-garisan text-dakwatLembut">
+              Kawasan Kampus KTD
+            </span>
+          </div>
+          <h3 class="font-editorial text-lg sm:text-xl font-bold text-dakwat mt-1.5">Rehat</h3>
+          <p class="text-sm text-dakwatLembut mt-1 leading-relaxed">
+            Waktu rehat, makan tengah hari, solat serta ruang ramah mesra antara pelajar diploma dan barisan pensyarah.
+          </p>
+        </article>
+
+        <!-- Sesi 4: 2:00 - 4:00 PTG -->
+        <article class="timeline-item relative bg-perkamen/50 border border-garisan/80 rounded-xl p-4 sm:p-5 transition-all" data-period="petang">
+          <span class="absolute -left-[22px] sm:-left-[28px] top-5 w-3.5 h-3.5 rounded-full bg-terakota ring-4 ring-gading"></span>
+          <div class="flex flex-wrap items-center justify-between gap-2">
+            <span class="inline-flex items-center gap-1.5 text-xs font-bold tracking-wider uppercase text-terakota">
+              2:00 PTG – 4:00 PTG
+            </span>
+            <span class="text-[11px] font-medium px-2.5 py-0.5 rounded-full bg-gading border border-garisan text-dakwatLembut">
+              BK1, BK2 &amp; BK3
+            </span>
+          </div>
+          <h3 class="font-editorial text-lg sm:text-xl font-bold text-dakwat mt-1.5">Aktiviti Pameran / Booth / Check Point</h3>
+          <p class="text-sm text-dakwatLembut mt-1 leading-relaxed">
+            Lawatan ke booth pameran dan penyertaan aktiviti interaktif di ketiga-tiga check point (CP 1 di BK1, CP 2 di BK2, dan CP 3 di BK3).
+          </p>
+        </article>
+
+      </div>
+    </section>
+
+    <!-- 3. SEKSYEN PENCERAMAH & TEMPAT/CHECK POINT (SUSUNAN 2 LAJUR PADA DESKTOP) -->
+    <div class="grid grid-cols-1 lg:grid-cols-12 gap-8">
+
+      <!-- SEKSYEN PENCERAMAH (5 LAJUR) -->
+      <section id="penceramah" class="lg:col-span-5 bg-gading border border-garisan rounded-2xl p-6 sm:p-7 shadow-sm scroll-mt-24 flex flex-col justify-between">
+        <div>
+          <div class="border-b border-garisan pb-3.5 mb-5">
+            <p class="text-xs font-semibold uppercase tracking-[0.16em] text-emas">Panel Jemputan</p>
+            <h2 class="font-editorial text-2xl font-bold text-dakwat mt-1">Penceramah Utama</h2>
+          </div>
+
+          <!-- Kad Profil Dr Abdullah Sudin -->
+          <div class="bg-perkamen/70 border border-garisan rounded-2xl p-5">
+            <div class="flex items-center gap-4">
+              <div class="w-16 h-16 rounded-2xl bg-gading border-2 border-terakota/40 flex items-center justify-center shrink-0 font-editorial font-bold text-xl text-terakota shadow-sm">
+                AS
+              </div>
+              <div>
+                <span class="inline-block text-[11px] font-semibold uppercase tracking-wider text-terakota mb-0.5">Sesi Talk / Ceramah</span>
+                <h3 class="font-editorial text-xl font-bold text-dakwat leading-snug">Dr Abdullah Sudin</h3>
+                <p class="text-xs text-dakwatLembut mt-0.5">Penceramah Jemputan UPI Day 2027</p>
+              </div>
+            </div>
+
+            <div class="mt-4 pt-4 border-t border-garisan/80 space-y-2 text-sm text-dakwatLembut">
+              <p class="flex items-center gap-2">
+                <svg class="w-4 h-4 text-emas shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <circle cx="12" cy="12" r="9" /><path d="M12 7v5l3 2" stroke-linecap="round" />
+                </svg>
+                <span><strong class="text-dakwat">Masa:</strong> 10:00 PG – 12:00 TGH</span>
+              </p>
+              <p class="flex items-center gap-2">
+                <svg class="w-4 h-4 text-terakota shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z" /><circle cx="12" cy="10" r="3" />
+                </svg>
+                <span><strong class="text-dakwat">Lokasi:</strong> Dewan Utama, KTD</span>
+              </p>
+            </div>
+
+            <!-- Butiran Tambahan Boleh Buka/Tutup -->
+            <div id="speaker-details" class="hidden mt-4 pt-4 border-t border-garisan/80 text-sm text-dakwatLembut leading-relaxed animate-fade-up">
+              Sesi ini dirangka khusus untuk membimbing pelajar diploma serta berkongsi pandangan strategik bersama para pensyarah mengenai persediaan akademik, pembangunan kemahiran, dan peluang masa depan. Peserta digalakkan hadir 15 minit lebih awal di Dewan Utama, KTD.
+            </div>
+
+            <button id="btn-toggle-speaker" type="button" aria-expanded="false" aria-controls="speaker-details" class="mt-4 w-full py-2.5 px-4 rounded-xl bg-gading hover:bg-perkamen border border-garisan text-xs font-semibold text-dakwat transition-colors flex items-center justify-center gap-1.5">
+              <span id="speaker-btn-text">Lihat Ringkasan Sesi</span>
+              <svg id="speaker-btn-icon" class="w-4 h-4 transition-transform" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M6 9l6 6 6-6" stroke-linecap="round" stroke-linejoin="round" />
+              </svg>
+            </button>
+          </div>
+        </div>
+
+        <!-- Peringatan Kehadiran -->
+        <div class="mt-5 pt-4 border-t border-garisan/70 text-xs text-dakwatLembut flex items-center justify-between gap-2">
+          <span>Terbuka kepada semua pelajar diploma &amp; pensyarah.</span>
+        </div>
+      </section>
+
+      <!-- SEKSYEN TEMPAT & CHECK POINT AKTIVITI/PAMERAN (7 LAJUR) -->
+      <section id="checkpoint" class="lg:col-span-7 bg-gading border border-garisan rounded-2xl p-6 sm:p-7 shadow-sm scroll-mt-24">
+        <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-3 border-b border-garisan pb-3.5 mb-5">
+          <div>
+            <p class="text-xs font-semibold uppercase tracking-[0.16em] text-terakota">2:00 PTG – 4:00 PTG</p>
+            <h2 class="font-editorial text-2xl font-bold text-dakwat mt-1">Tempat &amp; Check Point</h2>
+          </div>
+          <span class="inline-flex items-center gap-1.5 text-xs font-semibold text-terakota bg-perkamen border border-garisan px-3 py-1.5 rounded-full self-start sm:self-auto">
+            <svg class="w-3.5 h-3.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z" /><circle cx="12" cy="10" r="3" />
+            </svg>
+            Dewan Utama, KTD
+          </span>
+        </div>
+
+        <!-- Bar Kemajuan Interaktif Check Point -->
+        <div class="bg-perkamen border border-garisan rounded-xl p-4 mb-5">
+          <div class="flex items-center justify-between text-xs font-semibold mb-2">
+            <span class="text-dakwat">Kemajuan Jelajah Check Point Anda</span>
+            <span id="cp-progress-text" class="text-terakota">0 / 3 Selesai</span>
+          </div>
+          <div class="w-full h-2.5 bg-gading border border-garisan/80 rounded-full overflow-hidden">
+            <div id="cp-progress-bar" class="h-full bg-terakota rounded-full transition-all duration-300" style="width: 0%;"></div>
+          </div>
+          <div class="mt-2.5 flex items-center justify-between gap-2">
+            <p class="text-xs text-dakwatLembut">Tekan pada setiap check point di bawah untuk menandakan lawatan anda.</p>
+            <button id="btn-reset-cp" type="button" class="text-xs font-semibold text-terakota hover:underline shrink-0">
+              Set Semula
+            </button>
+          </div>
+        </div>
+
+        <!-- Senarai Check Point (CP 1: BK1, CP 2: BK2, CP 3: BK3) -->
+        <div class="border border-garisan rounded-xl overflow-hidden divide-y divide-garisan">
+
+          <!-- CP 1: BK1 -->
+          <div class="cp-row flex items-stretch bg-perkamen/40 transition-colors" data-cp="cp1">
+            <div class="w-16 sm:w-20 shrink-0 bg-terakota text-gading flex flex-col items-center justify-center p-2">
+              <span class="text-[10px] uppercase tracking-wider opacity-85">Check</span>
+              <span class="font-editorial font-bold text-base">CP 1</span>
+            </div>
+            <div class="flex-1 p-4 flex flex-col sm:flex-row sm:items-center justify-between gap-3">
+              <div>
+                <h3 class="text-base font-bold text-dakwat">BK1 — Bilik Kuliah 1</h3>
+                <p class="text-xs sm:text-sm text-dakwatLembut mt-0.5">Aktiviti Pameran &amp; Booth Check Point 1</p>
+              </div>
+              <button type="button" data-toggle-cp="cp1" class="cp-toggle-btn px-3.5 py-2 rounded-lg border border-garisan bg-gading hover:border-terakota text-xs font-semibold text-dakwat transition-colors shrink-0 flex items-center justify-center gap-1.5">
+                <span class="cp-btn-label">Tandakan Selesai</span>
+              </button>
+            </div>
+          </div>
+
+          <!-- CP 2: BK2 -->
+          <div class="cp-row flex items-stretch bg-gading transition-colors" data-cp="cp2">
+            <div class="w-16 sm:w-20 shrink-0 bg-emas text-gading flex flex-col items-center justify-center p-2">
+              <span class="text-[10px] uppercase tracking-wider opacity-85">Check</span>
+              <span class="font-editorial font-bold text-base">CP 2</span>
+            </div>
+            <div class="flex-1 p-4 flex flex-col sm:flex-row sm:items-center justify-between gap-3">
+              <div>
+                <h3 class="text-base font-bold text-dakwat">BK2 — Bilik Kuliah 2</h3>
+                <p class="text-xs sm:text-sm text-dakwatLembut mt-0.5">Aktiviti Pameran &amp; Booth Check Point 2</p>
+              </div>
+              <button type="button" data-toggle-cp="cp2" class="cp-toggle-btn px-3.5 py-2 rounded-lg border border-garisan bg-gading hover:border-terakota text-xs font-semibold text-dakwat transition-colors shrink-0 flex items-center justify-center gap-1.5">
+                <span class="cp-btn-label">Tandakan Selesai</span>
+              </button>
+            </div>
+          </div>
+
+          <!-- CP 3: BK3 -->
+          <div class="cp-row flex items-stretch bg-perkamen/40 transition-colors" data-cp="cp3">
+            <div class="w-16 sm:w-20 shrink-0 bg-dakwat text-gading flex flex-col items-center justify-center p-2">
+              <span class="text-[10px] uppercase tracking-wider opacity-85">Check</span>
+              <span class="font-editorial font-bold text-base">CP 3</span>
+            </div>
+            <div class="flex-1 p-4 flex flex-col sm:flex-row sm:items-center justify-between gap-3">
+              <div>
+                <h3 class="text-base font-bold text-dakwat">BK3 — Bilik Kuliah 3</h3>
+                <p class="text-xs sm:text-sm text-dakwatLembut mt-0.5">Aktiviti Pameran &amp; Booth Check Point 3</p>
+              </div>
+              <button type="button" data-toggle-cp="cp3" class="cp-toggle-btn px-3.5 py-2 rounded-lg border border-garisan bg-gading hover:border-terakota text-xs font-semibold text-dakwat transition-colors shrink-0 flex items-center justify-center gap-1.5">
+                <span class="cp-btn-label">Tandakan Selesai</span>
+              </button>
+            </div>
+          </div>
+
+        </div>
+
+        <!-- Mesej Tahniah Apabila Semua Check Point Selesai -->
+        <div id="cp-complete-msg" class="hidden mt-4 p-4 rounded-xl bg-emas/15 border border-emas/50 text-sm text-dakwat font-medium flex items-center gap-3 animate-fade-up">
+          <svg class="w-5 h-5 text-emas shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2">
+            <path d="M22 11.08V12a10 10 0 1 1-5.93-9.14" stroke-linecap="round" />
+            <path d="M22 4L12 14.01l-3-3" stroke-linecap="round" stroke-linejoin="round" />
+          </svg>
+          <span>Tahniah! Anda telah melengkapkan kesemua 3 Check Point (BK1, BK2 &amp; BK3) Hari Terbuka UPI Day.</span>
+        </div>
+      </section>
+
+    </div>
+
+    <!-- 4. SEKSYEN SERUAN PENDAFTARAN BAWAH -->
+    <section class="bg-gading border border-garisan rounded-2xl p-6 sm:p-8 text-center shadow-sm">
+      <p class="text-xs font-semibold uppercase tracking-[0.16em] text-terakota">21–25 Mac 2027 &bull; Dewan Utama, KTD</p>
+      <h2 class="font-editorial text-2xl sm:text-3xl font-bold text-dakwat mt-1.5">
+        Sedia Menyertai Hari Terbuka UPI Day?
+      </h2>
+      <p class="mt-2 text-sm sm:text-base text-dakwatLembut max-w-xl mx-auto leading-relaxed">
+        Sahkan kehadiran anda sekarang bagi memudahkan urusan pendaftaran pagi (8:00 PG – 9:00 PG) dan mendapatkan pas digital peserta.
+      </p>
+      <div class="mt-6 flex flex-col sm:flex-row items-center justify-center gap-3">
+        <button type="button" data-open-modal class="w-full sm:w-auto py-3.5 px-8 rounded-xl bg-terakota hover:bg-terakotaGelap text-gading text-sm sm:text-base font-semibold tracking-wide shadow-sm transition-colors">
+          Daftar hari terbuka kami
+        </button>
+        <a href="#utama" class="w-full sm:w-auto py-3.5 px-6 rounded-xl bg-perkamen hover:bg-garisan/40 border border-garisan text-dakwat text-sm font-semibold transition-colors">
+          Kembali ke Atas
+        </a>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ========================================================= -->
+  <!-- PENGAKI (FOOTER) EDITORIAL                                -->
+  <!-- ========================================================= -->
+  <footer class="border-t border-garisan bg-gading/70 mt-10">
+    <div class="max-w-5xl mx-auto px-4 sm:px-6 py-6 flex flex-col sm:flex-row items-center justify-between gap-3 text-xs text-dakwatLembut">
+      <p class="font-medium text-dakwat">Hari Terbuka UPI Day 2027 &bull; Dewan Utama, KTD</p>
+      <p>Khusus untuk Pelajar Diploma &amp; Pensyarah &bull; 21–25 Mac 2027</p>
+    </div>
+  </footer>
+
+  <!-- ========================================================= -->
+  <!-- MODAL PENDAFTARAN & PAS DIGITAL (BERFUNGSI PENUH)         -->
+  <!-- ========================================================= -->
+  <div id="registration-modal" class="hidden fixed inset-0 z-50 flex items-center justify-center p-4 bg-dakwat/55 backdrop-blur-sm" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+    <div class="relative w-full max-w-lg bg-gading border border-garisan rounded-2xl shadow-2xl overflow-hidden max-h-[92vh] flex flex-col animate-fade-up">
+
+      <!-- Kepala Modal -->
+      <div class="px-6 py-4 bg-perkamen border-b border-garisan flex items-center justify-between">
+        <div>
+          <p class="text-[11px] font-semibold uppercase tracking-wider text-terakota">Hari Terbuka UPI Day 2027</p>
+          <h3 id="modal-title" class="font-editorial text-xl font-bold text-dakwat">Borang Pendaftaran</h3>
+        </div>
+        <button id="btn-close-modal" type="button" class="p-2 rounded-xl border border-garisan bg-gading text-dakwat hover:border-terakota transition-colors" aria-label="Tutup borang">
+          <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round">
+            <path d="M6 6l12 12M18 6L6 18" />
+          </svg>
+        </button>
+      </div>
+
+      <!-- Badan Modal Boleh Tatal -->
+      <div class="p-6 overflow-y-auto">
+
+        <!-- PAPARAN 1: BORANG PENDAFTARAN -->
+        <form id="registration-form" class="space-y-4" novalidate>
+          <!-- Mesej Ralat Borang -->
+          <div id="form-error" class="hidden p-3 rounded-xl bg-terakota/10 border border-terakota/40 text-xs font-medium text-terakota"></div>
+
+          <!-- Kategori Peserta -->
+          <div>
+            <label class="block text-xs font-semibold uppercase tracking-wider text-dakwatLembut mb-1.5">Kategori Peserta</label>
+            <div class="grid grid-cols-2 gap-2.5">
+              <label class="cursor-pointer">
+                <input type="radio" name="kategori" value="Pelajar Diploma" class="peer sr-only" checked />
+                <div class="py-2.5 px-3 rounded-xl border border-garisan bg-perkamen/50 text-center text-sm font-semibold text-dakwatLembut peer-checked:border-terakota peer-checked:bg-terakota/10 peer-checked:text-terakota transition-colors">
+                  Pelajar Diploma
+                </div>
+              </label>
+              <label class="cursor-pointer">
+                <input type="radio" name="kategori" value="Pensyarah" class="peer sr-only" />
+                <div class="py-2.5 px-3 rounded-xl border border-garisan bg-perkamen/50 text-center text-sm font-semibold text-dakwatLembut peer-checked:border-terakota peer-checked:bg-terakota/10 peer-checked:text-terakota transition-colors">
+                  Pensyarah
+                </div>
+              </label>
+            </div>
+          </div>
+
+          <!-- Nama Penuh -->
+          <div>
+            <label for="input-nama" class="block text-xs font-semibold uppercase tracking-wider text-dakwatLembut mb-1.5">Nama Penuh</label>
+            <input id="input-nama" type="text" required placeholder="Contoh: Ahmad Farhan bin Ismail" class="w-full px-3.5 py-2.5 rounded-xl border border-garisan bg-gading text-sm text-dakwat placeholder:text-dakwatLembut/50 focus:border-terakota focus:outline-none" />
+          </div>
+
+          <!-- No. Matrik / ID Staf & No. Telefon -->
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-3.5">
+            <div>
+              <label for="input-id" class="block text-xs font-semibold uppercase tracking-wider text-dakwatLembut mb-1.5">No. Matrik / ID Staf</label>
+              <input id="input-id" type="text" required placeholder="Contoh: D2027001" class="w-full px-3.5 py-2.5 rounded-xl border border-garisan bg-gading text-sm text-dakwat placeholder:text-dakwatLembut/50 focus:border-terakota focus:outline-none" />
+            </div>
+            <div>
+              <label for="input-telefon" class="block text-xs font-semibold uppercase tracking-wider text-dakwatLembut mb-1.5">No. Telefon</label>
+              <input id="input-telefon" type="tel" required placeholder="Contoh: 012-3456789" class="w-full px-3.5 py-2.5 rounded-xl border border-garisan bg-gading text-sm text-dakwat placeholder:text-dakwatLembut/50 focus:border-terakota focus:outline-none" />
+            </div>
+          </div>
+
+          <!-- Pilihan Tarikh Kehadiran -->
+          <div>
+            <label for="input-tarikh" class="block text-xs font-semibold uppercase tracking-wider text-dakwatLembut mb-1.5">Tarikh Kehadiran Pilihan</label>
+            <select id="input-tarikh" class="w-full px-3.5 py-2.5 rounded-xl border border-garisan bg-gading text-sm text-dakwat focus:border-terakota focus:outline-none">
+              <option value="21 Mac 2027 (Ahad)">21 Mac 2027 (Ahad)</option>
+              <option value="22 Mac 2027 (Isnin)">22 Mac 2027 (Isnin)</option>
+              <option value="23 Mac 2027 (Selasa)">23 Mac 2027 (Selasa)</option>
+              <option value="24 Mac 2027 (Rabu)">24 Mac 2027 (Rabu)</option>
+              <option value="25 Mac 2027 (Khamis)">25 Mac 2027 (Khamis)</option>
+            </select>
+          </div>
+
+          <!-- Butang Hantar -->
+          <div class="pt-2">
+            <button type="submit" class="w-full py-3.5 px-5 rounded-xl bg-terakota hover:bg-terakotaGelap text-gading text-sm font-semibold tracking-wide shadow-sm transition-colors">
+              Sahkan Pendaftaran
+            </button>
+          </div>
+        </form>
+
+        <!-- PAPARAN 2: PAS DIGITAL BERJAYA DAFTAR -->
+        <div id="registration-success" class="hidden space-y-5 animate-fade-up">
+          <div class="text-center">
+            <div class="w-12 h-12 rounded-full bg-emas/15 text-emas flex items-center justify-center mx-auto mb-3">
+              <svg class="w-6 h-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M20 6L9 17l-5-5" />
+              </svg>
+            </div>
+            <h4 class="font-editorial text-2xl font-bold text-dakwat">Pendaftaran Berjaya!</h4>
+            <p class="text-xs sm:text-sm text-dakwatLembut mt-1">Tunjukkan pas digital ini di kaunter pendaftaran (8:00 PG – 9:00 PG) di Dewan Utama, KTD.</p>
+          </div>
+
+          <!-- Kad Pas Digital Editorial -->
+          <div class="bg-perkamen border-2 border-garisan rounded-2xl p-5 space-y-3">
+            <div class="flex items-center justify-between border-b border-garisan pb-3">
+              <div>
+                <p class="text-[10px] uppercase tracking-widest text-terakota font-bold">Pas Digital Peserta</p>
+                <p id="pass-code" class="font-mono text-base font-bold text-dakwat mt-0.5">UPI-2027-0000</p>
+              </div>
+              <!-- Corak Ikon QR SVG -->
+              <div class="w-12 h-12 bg-gading border border-garisan rounded-lg p-1.5 flex items-center justify-center text-dakwat" aria-hidden="true">
+                <svg class="w-full h-full" viewBox="0 0 24 24" fill="currentColor">
+                  <path d="M3 3h7v7H3V3zm2 2v3h3V5H5zm9-2h7v7h-7V3zm2 2v3h3V5h-3zM3 14h7v7H3v-7zm2 2v3h3v-3H5zm11-2h2v2h-2v-2zm3 0h2v2h-2v-2zm-5 3h2v2h-2v-2zm3 2h4v2h-4v-2zm-3 1h2v1h-2v-1z" />
+                </svg>
+              </div>
+            </div>
+
+            <div class="grid grid-cols-2 gap-3 text-xs">
+              <div>
+                <p class="text-dakwatLembut">Nama Peserta</p>
+                <p id="pass-nama" class="font-bold text-dakwat mt-0.5"></p>
+              </div>
+              <div>
+                <p class="text-dakwatLembut">Kategori</p>
+                <p id="pass-kategori" class="font-bold text-terakota mt-0.5"></p>
+              </div>
+              <div>
+                <p class="text-dakwatLembut">No. Matrik / ID</p>
+                <p id="pass-id" class="font-bold text-dakwat mt-0.5"></p>
+              </div>
+              <div>
+                <p class="text-dakwatLembut">Tarikh Kehadiran</p>
+                <p id="pass-tarikh" class="font-bold text-dakwat mt-0.5"></p>
+              </div>
+            </div>
+          </div>
+
+          <!-- Butang Tindakan Pas Digital -->
+          <div class="flex flex-col sm:flex-row gap-2.5">
+            <button id="btn-copy-code" type="button" class="flex-1 py-3 px-4 rounded-xl bg-terakota hover:bg-terakotaGelap text-gading text-xs font-semibold transition-colors">
+              Salin Kod Pendaftaran
+            </button>
+            <button id="btn-register-another" type="button" class="flex-1 py-3 px-4 rounded-xl bg-perkamen hover:bg-garisan/40 border border-garisan text-dakwat text-xs font-semibold transition-colors">
+              Daftar Peserta Lain
+            </button>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </div>
+
+  <!-- ========================================================= -->
+  <!-- PEMBERITAHUAN TOAST (PENGGANTI ALERT)                     -->
+  <!-- ========================================================= -->
+  <div id="toast" class="hidden fixed bottom-5 right-5 left-5 sm:left-auto z-50 max-w-sm bg-dakwat text-gading px-4 py-3.5 rounded-xl shadow-xl border border-emas/40 text-xs sm:text-sm font-medium flex items-center gap-2.5 animate-fade-up" role="status" aria-live="polite">
+    <span class="w-2 h-2 rounded-full bg-emas shrink-0"></span>
+    <span id="toast-message"></span>
+  </div>
+
+  <!-- ========================================================= -->
+  <!-- SKRIP INTERAKTIF PENUH                                    -->
+  <!-- ========================================================= -->
+  <script>
+    document.addEventListener('DOMContentLoaded', () => {
+      try {
+        // Kunci storan tempatan
+        const STORAGE_PASS_KEY = 'upi_day_2027_pass';
+        const STORAGE_CP_KEY = 'upi_day_2027_checkpoints';
+
+        // Elemen DOM Utama
+        const toastEl = document.getElementById('toast');
+        const toastMsgEl = document.getElementById('toast-message');
+        let toastTimer = null;
+
+        /**
+         * Paparkan pemberitahuan toast tanpa mengganggu pengguna (tiada alert)
+         */
+        function showToast(message) {
+          toastMsgEl.textContent = message;
+          toastEl.classList.remove('hidden');
+          clearTimeout(toastTimer);
+          toastTimer = setTimeout(() => {
+            toastEl.classList.add('hidden');
+          }, 3200);
+        }
+
+        /**
+         * Salin teks ke papan keratan menggunakan execCommand supaya serasi dengan iFrame
+         */
+        function copyToClipboard(text, successMsg) {
+          try {
+            const tempInput = document.createElement('textarea');
+            tempInput.value = text;
+            tempInput.setAttribute('readonly', '');
+            tempInput.style.position = 'absolute';
+            tempInput.style.left = '-9999px';
+            document.body.appendChild(tempInput);
+            tempInput.select();
+            document.execCommand('copy');
+            document.body.removeChild(tempInput);
+            showToast(successMsg);
+          } catch (err) {
+            showToast('Tidak dapat menyalin teks secara automatik.');
+          }
+        }
+
+        // =========================================================
+        // 1. MENU MUDAH ALIH
+        // =========================================================
+        const mobileMenuBtn = document.getElementById('mobile-menu-btn');
+        const mobileMenu = document.getElementById('mobile-menu');
+        const iconOpen = document.getElementById('icon-menu-open');
+        const iconClose = document.getElementById('icon-menu-close');
+
+        function setMobileMenu(open) {
+          mobileMenu.classList.toggle('hidden', !open);
+          iconOpen.classList.toggle('hidden', open);
+          iconClose.classList.toggle('hidden', !open);
+          mobileMenuBtn.setAttribute('aria-expanded', String(open));
+        }
+
+        mobileMenuBtn.addEventListener('click', () => {
+          const isHidden = mobileMenu.classList.contains('hidden');
+          setMobileMenu(isHidden);
+        });
+
+        document.querySelectorAll('.mobile-nav-link').forEach((link) => {
+          link.addEventListener('click', () => setMobileMenu(false));
+        });
+
+        // =========================================================
+        // 2. PENAPIS ATUR CARA (SEMUA / PAGI / PETANG)
+        // =========================================================
+        const filterButtons = document.querySelectorAll('.filter-btn');
+        const timelineItems = document.querySelectorAll('.timeline-item');
+
+        filterButtons.forEach((btn) => {
+          btn.addEventListener('click', () => {
+            const selected = btn.getAttribute('data-filter');
+
+            // Kemas kini gaya butang aktif
+            filterButtons.forEach((b) => {
+              b.classList.remove('bg-terakota', 'text-gading');
+              b.classList.add('text-dakwatLembut');
+            });
+            btn.classList.add('bg-terakota', 'text-gading');
+            btn.classList.remove('text-dakwatLembut');
+
+            // Tapis item garis masa
+            timelineItems.forEach((item) => {
+              const period = item.getAttribute('data-period');
+              if (selected === 'semua' || period === selected) {
+                item.classList.remove('hidden');
+              } else {
+                item.classList.add('hidden');
+              }
+            });
+          });
+        });
+
+        // =========================================================
+        // 3. RINGKASAN SESI PENCERAMAH (BUKA/TUTUP)
+        // =========================================================
+        const btnToggleSpeaker = document.getElementById('btn-toggle-speaker');
+        const speakerDetails = document.getElementById('speaker-details');
+        const speakerBtnText = document.getElementById('speaker-btn-text');
+        const speakerBtnIcon = document.getElementById('speaker-btn-icon');
+
+        btnToggleSpeaker.addEventListener('click', () => {
+          const isHidden = speakerDetails.classList.contains('hidden');
+          speakerDetails.classList.toggle('hidden', !isHidden);
+          btnToggleSpeaker.setAttribute('aria-expanded', String(isHidden));
+          speakerBtnText.textContent = isHidden ? 'Tutup Ringkasan Sesi' : 'Lihat Ringkasan Sesi';
+          speakerBtnIcon.style.transform = isHidden ? 'rotate(180deg)' : 'rotate(0deg)';
+        });
+
+        // =========================================================
+        // 4. PENJEJAK INTERAKTIF CHECK POINT (CP1, CP2, CP3)
+        // =========================================================
+        let completedCps = [];
+        try {
+          const savedCp = localStorage.getItem(STORAGE_CP_KEY);
+          if (savedCp) completedCps = JSON.parse(savedCp);
+        } catch (e) {
+          completedCps = [];
+        }
+
+        const cpProgressText = document.getElementById('cp-progress-text');
+        const cpProgressBar = document.getElementById('cp-progress-bar');
+        const cpCompleteMsg = document.getElementById('cp-complete-msg');
+        const btnResetCp = document.getElementById('btn-reset-cp');
+
+        function renderCheckpoints() {
+          const total = 3;
+          const count = completedCps.length;
+          const percent = Math.round((count / total) * 100);
+
+          cpProgressText.textContent = `${count} / ${total} Selesai`;
+          cpProgressBar.style.width = `${percent}%`;
+          cpCompleteMsg.classList.toggle('hidden', count < total);
+
+          document.querySelectorAll('[data-toggle-cp]').forEach((btn) => {
+            const cpId = btn.getAttribute('data-toggle-cp');
+            const isDone = completedCps.includes(cpId);
+            const label = btn.querySelector('.cp-btn-label');
+
+            if (isDone) {
+              btn.classList.remove('bg-gading', 'text-dakwat', 'border-garisan');
+              btn.classList.add('bg-terakota', 'text-gading', 'border-terakota');
+              label.textContent = '✓ Sudah Dilawati';
+            } else {
+              btn.classList.add('bg-gading', 'text-dakwat', 'border-garisan');
+              btn.classList.remove('bg-terakota', 'text-gading', 'border-terakota');
+              label.textContent = 'Tandakan Selesai';
+            }
+          });
+        }
+
+        document.querySelectorAll('[data-toggle-cp]').forEach((btn) => {
+          btn.addEventListener('click', () => {
+            const cpId = btn.getAttribute('data-toggle-cp');
+            if (completedCps.includes(cpId)) {
+              completedCps = completedCps.filter((id) => id !== cpId);
+            } else {
+              completedCps.push(cpId);
+              showToast(`Check Point ${cpId.toUpperCase()} ditandakan selesai!`);
+            }
+            try {
+              localStorage.setItem(STORAGE_CP_KEY, JSON.stringify(completedCps));
+            } catch (e) {}
+            renderCheckpoints();
+          });
+        });
+
+        btnResetCp.addEventListener('click', () => {
+          completedCps = [];
+          try {
+            localStorage.removeItem(STORAGE_CP_KEY);
+          } catch (e) {}
+          renderCheckpoints();
+          showToast('Senarai check point telah ditetapkan semula.');
+        });
+
+        renderCheckpoints();
+
+        // =========================================================
+        // 5. SIMPAN KE KALENDAR (.ICS) & SALIN INFO ACARA
+        // =========================================================
+        const btnDownloadIcs = document.getElementById('btn-download-ics');
+        const btnCopyInfo = document.getElementById('btn-copy-info');
+
+        btnDownloadIcs.addEventListener('click', () => {
+          const icsContent = [
+            'BEGIN:VCALENDAR',
+            'VERSION:2.0',
+            'PRODID:-//UPI Day 2027//KTD//MS',
+            'BEGIN:VEVENT',
+            'DTSTART:20270321T080000',
+            'DTEND:20270325T160000',
+            'SUMMARY:Hari Terbuka UPI Day 2027',
+            'LOCATION:Dewan Utama, KTD',
+            'DESCRIPTION:Hari Terbuka UPI Day untuk Pelajar Diploma & Pensyarah. Penceramah: Dr Abdullah Sudin. Atur cara: 8-9 Pendaftaran, 10-12 Talk/Ceramah, 12-2 Rehat, 2-4 Pameran/Booth/Check Point (BK1, BK2, BK3).',
+            'END:VEVENT',
+            'END:VCALENDAR'
+          ].join('\r\n');
+
+          const blob = new Blob([icsContent], { type: 'text/calendar;charset=utf-8' });
+          const url = URL.createObjectURL(blob);
+          const link = document.createElement('a');
+          link.href = url;
+          link.download = 'Hari-Terbuka-UPI-Day-2027.ics';
+          document.body.appendChild(link);
+          link.click();
+          document.body.removeChild(link);
+          URL.revokeObjectURL(url);
+          showToast('Fail kalendar (.ics) telah dimuat turun.');
+        });
+
+        btnCopyInfo.addEventListener('click', () => {
+          const infoText =
+            'Hari Terbuka UPI Day 2027 (Pelajar Diploma & Pensyarah)\n' +
+            'Tarikh: 21–25 Mac 2027 | Masa: 8:00 PG – 4:00 PTG\n' +
+            'Tempat: Dewan Utama, KTD\n' +
+            'Penceramah: Dr Abdullah Sudin\n' +
+            'Check Point: CP 1 (BK1), CP 2 (BK2), CP 3 (BK3)';
+          copyToClipboard(infoText, 'Maklumat acara berjaya disalin!');
+        });
+
+        // =========================================================
+        // 6. MODAL PENDAFTARAN & PAS DIGITAL
+        // =========================================================
+        const modal = document.getElementById('registration-modal');
+        const btnCloseModal = document.getElementById('btn-close-modal');
+        const regForm = document.getElementById('registration-form');
+        const formError = document.getElementById('form-error');
+        const regSuccess = document.getElementById('registration-success');
+        const modalTitle = document.getElementById('modal-title');
+
+        const registeredBanner = document.getElementById('registered-banner');
+        const registeredBannerMeta = document.getElementById('registered-banner-meta');
+        const btnViewPass = document.getElementById('btn-view-pass');
+        const btnCopyCode = document.getElementById('btn-copy-code');
+        const btnRegisterAnother = document.getElementById('btn-register-another');
+
+        let currentPass = null;
+
+        function populatePassUI(passData) {
+          document.getElementById('pass-code').textContent = passData.code;
+          document.getElementById('pass-nama').textContent = passData.nama;
+          document.getElementById('pass-kategori').textContent = passData.kategori;
+          document.getElementById('pass-id').textContent = passData.id;
+          document.getElementById('pass-tarikh').textContent = passData.tarikh;
+
+          registeredBannerMeta.textContent = `${passData.nama} (${passData.kategori}) • Kod: ${passData.code}`;
+          registeredBanner.classList.remove('hidden');
+        }
+
+        function openModal(showPassDirectly = false) {
+          setMobileMenu(false);
+          formError.classList.add('hidden');
+
+          if (showPassDirectly && currentPass) {
+            regForm.classList.add('hidden');
+            regSuccess.classList.remove('hidden');
+            modalTitle.textContent = 'Pas Digital Peserta';
+          } else {
+            regForm.classList.remove('hidden');
+            regSuccess.classList.add('hidden');
+            modalTitle.textContent = 'Borang Pendaftaran';
+          }
+
+          modal.classList.remove('hidden');
+          document.body.style.overflow = 'hidden';
+        }
+
+        function closeModal() {
+          modal.classList.add('hidden');
+          document.body.style.overflow = '';
+        }
+
+        // Muat pas sedia ada jika pengguna pernah mendaftar
+        try {
+          const savedPass = localStorage.getItem(STORAGE_PASS_KEY);
+          if (savedPass) {
+            currentPass = JSON.parse(savedPass);
+            populatePassUI(currentPass);
+          }
+        } catch (e) {}
+
+        // Semua butang "Daftar hari terbuka kami"
+        document.querySelectorAll('[data-open-modal]').forEach((btn) => {
+          btn.addEventListener('click', () => openModal(false));
+        });
+
+        btnViewPass.addEventListener('click', () => openModal(true));
+        btnCloseModal.addEventListener('click', closeModal);
+
+        // Tutup modal apabila klik di luar kotak modal
+        modal.addEventListener('click', (e) => {
+          if (e.target === modal) closeModal();
+        });
+
+        // Tutup modal dengan kekunci Escape
+        document.addEventListener('keydown', (e) => {
+          if (e.key === 'Escape' && !modal.classList.contains('hidden')) {
+            closeModal();
+          }
+        });
+
+        // Proses penghantaran borang pendaftaran
+        regForm.addEventListener('submit', (e) => {
+          e.preventDefault();
+          formError.classList.add('hidden');
+
+          const kategori = regForm.querySelector('input[name="kategori"]:checked').value;
+          const nama = document.getElementById('input-nama').value.trim();
+          const id = document.getElementById('input-id').value.trim();
+          const telefon = document.getElementById('input-telefon').value.trim();
+          const tarikh = document.getElementById('input-tarikh').value;
+
+          if (!nama || !id || !telefon) {
+            formError.textContent = 'Sila lengkapkan Nama Penuh, No. Matrik / ID Staf, dan No. Telefon anda.';
+            formError.classList.remove('hidden');
+            return;
+          }
+
+          // Jana kod pendaftaran unik
+          const randomNum = Math.floor(1000 + Math.random() * 9000);
+          currentPass = {
+            code: `UPI-2027-${randomNum}`,
+            kategori,
+            nama,
+            id,
+            telefon,
+            tarikh
+          };
+
+          try {
+            localStorage.setItem(STORAGE_PASS_KEY, JSON.stringify(currentPass));
+          } catch (err) {}
+
+          populatePassUI(currentPass);
+          regForm.classList.add('hidden');
+          regSuccess.classList.remove('hidden');
+          modalTitle.textContent = 'Pas Digital Peserta';
+          showToast('Pendaftaran anda telah berjaya disimpan!');
+        });
+
+        btnCopyCode.addEventListener('click', () => {
+          if (currentPass) {
+            copyToClipboard(currentPass.code, `Kod ${currentPass.code} berjaya disalin!`);
+          }
+        });
+
+        btnRegisterAnother.addEventListener('click', () => {
+          regForm.reset();
+          regSuccess.classList.add('hidden');
+          regForm.classList.remove('hidden');
+          modalTitle.textContent = 'Borang Pendaftaran';
+        });
+
+      } catch (error) {
+        console.error('Ralat aplikasi:', error);
+      }
+    });
+  </script>
+</body>
+</html>
